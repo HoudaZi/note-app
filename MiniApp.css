@@ -1,0 +1,189 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+  background: #fffcfc;
+  z-index: 1;
+}
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+header h1 {
+  color: #222121;
+  font-size: 2rem;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 7px;
+  border: none;
+  width: 150px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  justify-content: center;
+}
+.button-green { 
+  background-color: #101010; 
+}
+.button-blue { 
+  background-color: #29de2f; 
+  width: 110px; 
+}
+.button-orange { 
+  background-color: #ffc800; 
+  color: #282828; 
+}
+.button span {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #0c0b08;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.input-field { 
+  padding: 10px; 
+  border-radius: 5px; 
+  border: 1px solid #ccc; 
+}
+.add-button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: #525253;
+  color: #fff;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.cartes-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.carde {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  background-color: #fff3e2; 
+  color: #604f2b; 
+  border: 3px solid #ffc800
+}
+.carde button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+#click1 { 
+  background-color: #6fd223; 
+  color: #6fd223; 
+  border: 1px solid #6fd223; 
+}
+#click2, #click3 { 
+  background-color: #ffc800; 
+  color: #ffc800; 
+  border: 1px solid #ffc800; 
+}
+form {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  background-color: #ddd3d3;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: fixed;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 100;
+  transition: top 0.3s;
+}
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-top: 10px;
+}
+#button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #3e403e;
+  color: #fff;
+  cursor: pointer;
+}
+#button:hover { 
+  background-color: #505050; 
+}
+.mark-done{
+  background-color: #fca71e;
+  color: #fca71e;
+}
+.overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  z-index: 50;
+}
+@media (max-width: 600px) {
+    .button-container { 
+      gap: 10px; 
+    }
+    .container { 
+      flex-direction: column; 
+      gap: 10px; 
+    }
+    .cartes-container .carde { 
+      flex-direction: column; 
+      align-items: flex-start; 
+      gap: 10px; 
+    }
+    .carde button { 
+      align-self: flex-end; 
+    }
+}

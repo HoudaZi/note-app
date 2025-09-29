@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Mini Application</title>
+      <link rel="stylesheet" href="MiniApp.css">
+    </head>
+    <body>
+      <header>
+        <h1>MY PRIORITIES</h1>
+      </header>
+      <div class="button-container">
+        <button class="button button-green" id="button-green"><span id="button1">0</span> ALL notes</button>
+        <button class="button button-blue"><span id="button2">0</span> Done</button>
+        <button class="button button-orange"><span id="button3">0</span> Pending</button>
+      </div>
+      <div class="container">
+        <input type="text" placeholder="Rechercher note..." class="input-field">
+        <button class="add-button">Add</button>
+      </div>
+      <div class="cartes-container"></div>
+      <div class="overlay"></div>
+      <form>
+        <h3>Add note</h3>
+        <label for="">Texte</label>
+        <textarea placeholder="Ajouter note..."></textarea>
+        <button type="button" id="button">ADD</button>
+      </form>
+      <script src="MiniApp.js"></script>
+      <audio id="sound-clickX" src="a (2).mp3"></audio>
+    </body>
+  </html>
